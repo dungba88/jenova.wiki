@@ -1,6 +1,24 @@
-## installation
-
 This will help you get up and running with Jenova.
+
+## requirements
+
+The following packages need to be installed via `pip`
+- `gunicorn`: lightweight WSGI HTTP Server
+- `falcon`: super fast RESTful framework
+- `httplib2`: HTTP client
+
+For the bot, these packages are required:
+- `pygame`: for audio playback
+- `pyttsx`, `gTTS`: TTS engines
+
+For the server, these packages are required:
+- `sklearn`, `nltk`: for machine learning algorithms and utilities
+- `numpy`, `scipy`: libraries used by `sklearn`
+- `tinysegmenter`: Japanese tokenizer
+
+Python3 and [ev3dev-lang-python](https://github.com/rhempel/ev3dev-lang-python) are also required to run the application. It's ok to run the application without `ev3dev`, but you won't have the features related to Lego EV3 like motor controlling.
+
+## installation
 
 1. Install the dependencies
 
