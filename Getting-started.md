@@ -54,3 +54,5 @@ Now the bot can be accessed from http://localhost:8081 and the server can be acc
 4. Start the UI
 
 For this, you need to install a web server which supports static files, like `Apache` or `nginx`, and make the ui/ folder accessible by HTTP. Setup will depend on which web server you choose.
+
+Now you are ready to interact with bot!
