@@ -36,9 +36,9 @@ https://github.com/marytts/marytts/wiki/Local-MaryTTS-Server-Installation
 
 2. Checkout the source code and install the framework
 ```bash
-git clone https://github.com/dungba88/jenova.git
+git clone --recursive https://github.com/dungba88/jenova.git
 cd jenova
-sudo pip3 install framework/
+sudo pip3 install orion/
 ```
 
 3. Run the bot
